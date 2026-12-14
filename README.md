@@ -1,4 +1,4 @@
-# ShelfWatch
+# Shelf Watch (SQL + Gemini)
 
 Two AI copilots for the inventory analyst of a quick-commerce dark store in India, built on BigQuery. One reads messy ops messages ("toned milk short 10 crates, truck after 4pm") into structured events. The other writes the top of each store's 7am email, above tables built in SQL. SQL computes every number, code checks every AI output, every failure has a fallback, and a person approves every email before it is sent.
 
