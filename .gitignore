@@ -1,0 +1,19 @@
+# Only the folders and files below are published; everything else stays local.
+/*
+!/.gitignore
+!/README.md
+!/sql/
+!/scripts/
+!/prompts/
+!/app/
+!/eval/
+!/.streamlit/
+!/docs/
+/docs/*
+!/docs/data_dictionary.md
+!/docs/screenshots/
+
+# local settings and Python caches inside the published folders
+.streamlit/secrets.toml
+__pycache__/
+*.pyc

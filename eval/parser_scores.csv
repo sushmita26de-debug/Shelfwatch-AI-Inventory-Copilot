@@ -1,0 +1,15 @@
+,ai,ai_parser_messy,regex,regex_parser_messy
+messages,766,26,766,26
+true_events,658,27,658,27
+auto_accept_accuracy_pct,100.0,100.0,100.0,62.5
+auto_accepted_rows,686,19,316,8
+silent_misses,0,0,0,2
+messages_no_human_pct,87.7,57.7,40.1,30.8
+event_recall_pct,100.0,100.0,100.0,66.7
+events_fully_right_pct,95.6,96.3,51.5,48.1
+wrong_store,0,0,1,0
+wrong_item,28,0,317,4
+wrong_qty_units,4,0,25,0
+wrong_eta,0,1,0,1
+duplicates_caught,49/51,1/1,20/51,1/1
+ai_fallback_messages,0,0,0,0

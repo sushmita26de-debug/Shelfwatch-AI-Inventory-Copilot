@@ -1,0 +1,16 @@
+# ShelfWatch app look: light, with the email's own blue, so the app matches the email it previews
+# (the email arrives white in Gmail). The page is a soft blue-grey; app/app.py draws white cards on it.
+# The cards are styled for this light theme.
+[theme]
+base = "light"
+primaryColor = "#1a73e8"              # the blue of the email's "today's focus" bar
+backgroundColor = "#eef2f8"           # the page: soft blue-grey
+secondaryBackgroundColor = "#f4f6fb"  # text boxes, menus and code
+textColor = "#1f2933"
+borderColor = "#dfe4ea"
+showWidgetBorder = true
+baseRadius = "medium"
+
+[client]
+# no "Deploy" button or developer menu: the page is for the analyst who approves the briefs
+toolbarMode = "viewer"

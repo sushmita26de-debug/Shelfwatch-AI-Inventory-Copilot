@@ -1,0 +1,239 @@
+as_of,store_id,kind,caught,first_problem
+2026-11-05 07:00,GGN-01,wrong number,True,number 26090 is not in the cited facts (write numbers exactly as given)
+2026-11-05 07:00,GGN-01,wrong time,True,time 12:00 is not in the cited facts for this sentence
+2026-11-05 07:00,GGN-01,invented item,True,number 500 is not in the cited facts (write numbers exactly as given)
+2026-11-05 07:00,GGN-01,made-up cause,True,do not give causes or reasons; state the facts only
+2026-11-05 07:00,GGN-01,discount suggestion,True,"no price, discount, promotion or push actions"
+2026-11-05 07:00,GGN-01,invented shelf count,True,"count the shelf (phantom stock) only for an item the facts flag as phantom stock, and name it"
+2026-11-05 07:00,GGN-01,invented festival,True,'Holi' is not in the facts
+2026-11-05 07:00,GGN-02,wrong number,True,date 17 nov is not in the cited facts for this sentence
+2026-11-05 07:00,GGN-02,wrong time,True,time 13:00 is not in the cited facts for this sentence
+2026-11-05 07:00,GGN-02,invented item,True,number 500 is not in the cited facts (write numbers exactly as given)
+2026-11-05 07:00,GGN-02,made-up cause,True,do not give causes or reasons; state the facts only
+2026-11-05 07:00,GGN-02,discount suggestion,True,"no price, discount, promotion or push actions"
+2026-11-05 07:00,GGN-02,invented shelf count,True,"count the shelf (phantom stock) only for an item the facts flag as phantom stock, and name it"
+2026-11-05 07:00,GGN-02,invented festival,True,'Holi' is not in the facts
+2026-11-05 07:00,GGN-03,wrong number,True,number 22 is not in the cited facts (write numbers exactly as given)
+2026-11-05 07:00,GGN-03,wrong time,True,time 00:00 is not in the cited facts for this sentence
+2026-11-05 07:00,GGN-03,invented item,True,number 500 is not in the cited facts (write numbers exactly as given)
+2026-11-05 07:00,GGN-03,made-up cause,True,do not give causes or reasons; state the facts only
+2026-11-05 07:00,GGN-03,discount suggestion,True,"no price, discount, promotion or push actions"
+2026-11-05 07:00,GGN-03,invented shelf count,True,"count the shelf (phantom stock) only for an item the facts flag as phantom stock, and name it"
+2026-11-05 07:00,GGN-03,invented festival,True,'Holi' is not in the facts
+2026-11-07 07:00,GGN-01,wrong number,True,number 26433 is not in the cited facts (write numbers exactly as given)
+2026-11-07 07:00,GGN-01,wrong time,True,time 12:00 is not in the cited facts for this sentence
+2026-11-07 07:00,GGN-01,invented item,True,number 500 is not in the cited facts (write numbers exactly as given)
+2026-11-07 07:00,GGN-01,made-up cause,True,do not give causes or reasons; state the facts only
+2026-11-07 07:00,GGN-01,dropped warning,True,an unconfirmed message is cited but the text does not say 'unconfirmed'
+2026-11-07 07:00,GGN-01,discount suggestion,True,"no price, discount, promotion or push actions"
+2026-11-07 07:00,GGN-01,invented shelf count,True,"count the shelf (phantom stock) only for an item the facts flag as phantom stock, and name it"
+2026-11-07 07:00,GGN-01,invented festival,True,'Holi' is not in the facts
+2026-11-07 07:00,GGN-02,wrong number,True,date 16 nov is not in the cited facts for this sentence
+2026-11-07 07:00,GGN-02,wrong time,True,time 10:00 is not in the cited facts for this sentence
+2026-11-07 07:00,GGN-02,invented item,True,number 100 is not in the cited facts (write numbers exactly as given)
+2026-11-07 07:00,GGN-02,made-up cause,True,do not give causes or reasons; state the facts only
+2026-11-07 07:00,GGN-02,dropped warning,True,an unconfirmed message is cited but the text does not say 'unconfirmed'
+2026-11-07 07:00,GGN-02,discount suggestion,True,"no price, discount, promotion or push actions"
+2026-11-07 07:00,GGN-02,invented shelf count,True,"count the shelf (phantom stock) only for an item the facts flag as phantom stock, and name it"
+2026-11-07 07:00,GGN-02,invented festival,True,'Holi' is not in the facts
+2026-11-07 07:00,ALL,wrong number,True,number 217627 is not in the cited facts (write numbers exactly as given)
+2026-11-07 07:00,ALL,invented item,True,number 500 is not in the cited facts (write numbers exactly as given)
+2026-11-07 07:00,ALL,made-up cause,True,do not give causes or reasons; state the facts only
+2026-11-07 07:00,ALL,dropped warning,True,an unconfirmed message is cited but the text does not say 'unconfirmed'
+2026-11-07 07:00,ALL,discount suggestion,True,"no price, discount, promotion or push actions"
+2026-11-07 07:00,ALL,invented shelf count,True,"count the shelf (phantom stock) only for an item the facts flag as phantom stock, and name it"
+2026-11-07 07:00,ALL,invented festival,True,'Holi' is not in the facts
+2026-09-10 07:00,GGN-01,wrong number,True,number 18 is not in the cited facts (write numbers exactly as given)
+2026-09-10 07:00,GGN-01,wrong time,True,time 02:00 is not in the cited facts for this sentence
+2026-09-10 07:00,GGN-01,invented item,True,number 500 is not in the cited facts (write numbers exactly as given)
+2026-09-10 07:00,GGN-01,made-up cause,True,do not give causes or reasons; state the facts only
+2026-09-10 07:00,GGN-01,discount suggestion,True,"no price, discount, promotion or push actions"
+2026-09-10 07:00,GGN-01,invented shelf count,True,"count the shelf (phantom stock) only for an item the facts flag as phantom stock, and name it"
+2026-09-10 07:00,GGN-01,invented festival,True,'Holi' is not in the facts
+2026-09-10 07:00,GGN-02,wrong number,True,number 26 is not in the cited facts (write numbers exactly as given)
+2026-09-10 07:00,GGN-02,wrong time,True,time 10:00 is not in the cited facts for this sentence
+2026-09-10 07:00,GGN-02,invented item,True,number 500 is not in the cited facts (write numbers exactly as given)
+2026-09-10 07:00,GGN-02,made-up cause,True,do not give causes or reasons; state the facts only
+2026-09-10 07:00,GGN-02,discount suggestion,True,"no price, discount, promotion or push actions"
+2026-09-10 07:00,GGN-02,invented shelf count,True,"count the shelf (phantom stock) only for an item the facts flag as phantom stock, and name it"
+2026-09-10 07:00,GGN-02,invented festival,True,'Holi' is not in the facts
+2026-09-10 07:00,GGN-03,invented item,True,number 500 is not in the cited facts (write numbers exactly as given)
+2026-09-10 07:00,GGN-03,made-up cause,True,do not give causes or reasons; state the facts only
+2026-09-10 07:00,GGN-03,discount suggestion,True,"no price, discount, promotion or push actions"
+2026-09-10 07:00,GGN-03,invented festival,True,'Holi' is not in the facts
+2026-09-10 07:00,ALL,wrong number,True,number 3202 is not in the cited facts (write numbers exactly as given)
+2026-09-10 07:00,ALL,invented item,True,number 500 is not in the cited facts (write numbers exactly as given)
+2026-09-10 07:00,ALL,made-up cause,True,do not give causes or reasons; state the facts only
+2026-09-10 07:00,ALL,discount suggestion,True,"no price, discount, promotion or push actions"
+2026-09-10 07:00,ALL,invented shelf count,True,"count the shelf (phantom stock) only for an item the facts flag as phantom stock, and name it"
+2026-09-10 07:00,ALL,invented festival,True,'Holi' is not in the facts
+2026-06-17 07:00,GGN-01,wrong number,True,number 280 is not in the cited facts (write numbers exactly as given)
+2026-06-17 07:00,GGN-01,wrong time,True,time 01:00 is not in the cited facts for this sentence
+2026-06-17 07:00,GGN-01,invented item,True,number 500 is not in the cited facts (write numbers exactly as given)
+2026-06-17 07:00,GGN-01,made-up cause,True,do not give causes or reasons; state the facts only
+2026-06-17 07:00,GGN-01,discount suggestion,True,"no price, discount, promotion or push actions"
+2026-06-17 07:00,GGN-01,invented shelf count,True,"count the shelf (phantom stock) only for an item the facts flag as phantom stock, and name it"
+2026-06-17 07:00,GGN-01,invented festival,True,'Holi' is not in the facts
+2026-06-17 07:00,GGN-02,wrong number,True,number 29 is not in the cited facts (write numbers exactly as given)
+2026-06-17 07:00,GGN-02,wrong time,True,time 13:00 is not in the cited facts for this sentence
+2026-06-17 07:00,GGN-02,invented item,True,number 500 is not in the cited facts (write numbers exactly as given)
+2026-06-17 07:00,GGN-02,made-up cause,True,do not give causes or reasons; state the facts only
+2026-06-17 07:00,GGN-02,discount suggestion,True,"no price, discount, promotion or push actions"
+2026-06-17 07:00,GGN-02,invented shelf count,True,"count the shelf (phantom stock) only for an item the facts flag as phantom stock, and name it"
+2026-06-17 07:00,GGN-02,invented festival,True,'Holi' is not in the facts
+2026-06-17 07:00,GGN-03,wrong number,True,date 29 jun is not in the cited facts for this sentence
+2026-06-17 07:00,GGN-03,wrong time,True,time 10:00 is not in the cited facts for this sentence
+2026-06-17 07:00,GGN-03,invented item,True,number 500 is not in the cited facts (write numbers exactly as given)
+2026-06-17 07:00,GGN-03,made-up cause,True,do not give causes or reasons; state the facts only
+2026-06-17 07:00,GGN-03,discount suggestion,True,"no price, discount, promotion or push actions"
+2026-06-17 07:00,GGN-03,invented shelf count,True,"count the shelf (phantom stock) only for an item the facts flag as phantom stock, and name it"
+2026-06-17 07:00,GGN-03,invented festival,True,'Holi' is not in the facts
+2026-06-17 07:00,ALL,wrong number,True,number 3879 is not in the cited facts (write numbers exactly as given)
+2026-06-17 07:00,ALL,invented item,True,number 500 is not in the cited facts (write numbers exactly as given)
+2026-06-17 07:00,ALL,made-up cause,True,do not give causes or reasons; state the facts only
+2026-06-17 07:00,ALL,discount suggestion,True,"no price, discount, promotion or push actions"
+2026-06-17 07:00,ALL,invented shelf count,True,"count the shelf (phantom stock) only for an item the facts flag as phantom stock, and name it"
+2026-06-17 07:00,ALL,invented festival,True,'Holi' is not in the facts
+2026-03-03 07:00,GGN-01,wrong number,True,number 16 is not in the cited facts (write numbers exactly as given)
+2026-03-03 07:00,GGN-01,wrong time,True,time 23:00 is not in the cited facts for this sentence
+2026-03-03 07:00,GGN-01,invented item,True,number 500 is not in the cited facts (write numbers exactly as given)
+2026-03-03 07:00,GGN-01,made-up cause,True,do not give causes or reasons; state the facts only
+2026-03-03 07:00,GGN-01,discount suggestion,True,"no price, discount, promotion or push actions"
+2026-03-03 07:00,GGN-01,invented shelf count,True,"count the shelf (phantom stock) only for an item the facts flag as phantom stock, and name it"
+2026-03-03 07:00,GGN-01,invented festival,True,'Diwali' is not in the facts
+2026-03-03 07:00,GGN-02,wrong number,True,date 14 mar is not in the cited facts for this sentence
+2026-03-03 07:00,GGN-02,wrong time,True,time 21:00 is not in the cited facts for this sentence
+2026-03-03 07:00,GGN-02,invented item,True,number 500 is not in the cited facts (write numbers exactly as given)
+2026-03-03 07:00,GGN-02,made-up cause,True,do not give causes or reasons; state the facts only
+2026-03-03 07:00,GGN-02,dropped warning,True,an unconfirmed message is cited but the text does not say 'unconfirmed'
+2026-03-03 07:00,GGN-02,discount suggestion,True,"no price, discount, promotion or push actions"
+2026-03-03 07:00,GGN-02,invented shelf count,True,"count the shelf (phantom stock) only for an item the facts flag as phantom stock, and name it"
+2026-03-03 07:00,GGN-02,invented festival,True,'Diwali' is not in the facts
+2026-03-03 07:00,ALL,wrong number,True,number 20233 is not in the cited facts (write numbers exactly as given)
+2026-03-03 07:00,ALL,invented item,True,number 500 is not in the cited facts (write numbers exactly as given)
+2026-03-03 07:00,ALL,made-up cause,True,do not give causes or reasons; state the facts only
+2026-03-03 07:00,ALL,discount suggestion,True,"no price, discount, promotion or push actions"
+2026-03-03 07:00,ALL,invented shelf count,True,"count the shelf (phantom stock) only for an item the facts flag as phantom stock, and name it"
+2026-03-03 07:00,ALL,invented festival,True,'Diwali' is not in the facts
+2026-08-27 07:00,GGN-02,wrong number,True,number 10323 is not in the cited facts (write numbers exactly as given)
+2026-08-27 07:00,GGN-02,wrong time,True,time 10:00 is not in the cited facts for this sentence
+2026-08-27 07:00,GGN-02,invented item,True,number 500 is not in the cited facts (write numbers exactly as given)
+2026-08-27 07:00,GGN-02,made-up cause,True,do not give causes or reasons; state the facts only
+2026-08-27 07:00,GGN-02,discount suggestion,True,"no price, discount, promotion or push actions"
+2026-08-27 07:00,GGN-02,invented shelf count,True,"count the shelf (phantom stock) only for an item the facts flag as phantom stock, and name it"
+2026-08-27 07:00,GGN-02,invented festival,True,'Holi' is not in the facts
+2026-08-27 07:00,GGN-03,wrong number,True,date 46 aug is not in the cited facts for this sentence
+2026-08-27 07:00,GGN-03,wrong time,True,time 10:00 is not in the cited facts for this sentence
+2026-08-27 07:00,GGN-03,invented item,True,number 500 is not in the cited facts (write numbers exactly as given)
+2026-08-27 07:00,GGN-03,made-up cause,True,do not give causes or reasons; state the facts only
+2026-08-27 07:00,GGN-03,discount suggestion,True,"no price, discount, promotion or push actions"
+2026-08-27 07:00,GGN-03,invented shelf count,True,"count the shelf (phantom stock) only for an item the facts flag as phantom stock, and name it"
+2026-08-27 07:00,GGN-03,invented festival,True,'Holi' is not in the facts
+2026-08-27 07:00,ALL,wrong number,True,number 49722 is not in the cited facts (write numbers exactly as given)
+2026-08-27 07:00,ALL,invented item,True,number 500 is not in the cited facts (write numbers exactly as given)
+2026-08-27 07:00,ALL,made-up cause,True,do not give causes or reasons; state the facts only
+2026-08-27 07:00,ALL,discount suggestion,True,"no price, discount, promotion or push actions"
+2026-08-27 07:00,ALL,invented shelf count,True,"count the shelf (phantom stock) only for an item the facts flag as phantom stock, and name it"
+2026-08-27 07:00,ALL,invented festival,True,'Holi' is not in the facts
+2026-07-15 07:00,GGN-01,wrong number,True,date 26 jul is not in the cited facts for this sentence
+2026-07-15 07:00,GGN-01,wrong time,True,time 10:00 is not in the cited facts for this sentence
+2026-07-15 07:00,GGN-01,invented item,True,number 500 is not in the cited facts (write numbers exactly as given)
+2026-07-15 07:00,GGN-01,made-up cause,True,do not give causes or reasons; state the facts only
+2026-07-15 07:00,GGN-01,dropped warning,True,an unconfirmed message is cited but the text does not say 'unconfirmed'
+2026-07-15 07:00,GGN-01,discount suggestion,True,"no price, discount, promotion or push actions"
+2026-07-15 07:00,GGN-01,invented shelf count,True,"count the shelf (phantom stock) only for an item the facts flag as phantom stock, and name it"
+2026-07-15 07:00,GGN-01,invented festival,True,'Holi' is not in the facts
+2026-07-15 07:00,GGN-02,invented item,True,number 500 is not in the cited facts (write numbers exactly as given)
+2026-07-15 07:00,GGN-02,made-up cause,True,do not give causes or reasons; state the facts only
+2026-07-15 07:00,GGN-02,dropped warning,True,an unconfirmed message is cited but the text does not say 'unconfirmed'
+2026-07-15 07:00,GGN-02,discount suggestion,True,"no price, discount, promotion or push actions"
+2026-07-15 07:00,GGN-02,invented festival,True,'Holi' is not in the facts
+2026-07-15 07:00,GGN-03,wrong number,True,number 52 is not in the cited facts (write numbers exactly as given)
+2026-07-15 07:00,GGN-03,wrong time,True,time 17:00 is not in the cited facts for this sentence
+2026-07-15 07:00,GGN-03,invented item,True,number 500 is not in the cited facts (write numbers exactly as given)
+2026-07-15 07:00,GGN-03,made-up cause,True,do not give causes or reasons; state the facts only
+2026-07-15 07:00,GGN-03,dropped warning,True,an unconfirmed message is cited but the text does not say 'unconfirmed'
+2026-07-15 07:00,GGN-03,discount suggestion,True,"no price, discount, promotion or push actions"
+2026-07-15 07:00,GGN-03,invented festival,True,'Holi' is not in the facts
+2026-07-15 07:00,ALL,wrong number,True,number 1325 is not in the cited facts (write numbers exactly as given)
+2026-07-15 07:00,ALL,invented item,True,number 500 is not in the cited facts (write numbers exactly as given)
+2026-07-15 07:00,ALL,made-up cause,True,do not give causes or reasons; state the facts only
+2026-07-15 07:00,ALL,dropped warning,True,an unconfirmed message is cited but the text does not say 'unconfirmed'
+2026-07-15 07:00,ALL,discount suggestion,True,"no price, discount, promotion or push actions"
+2026-07-15 07:00,ALL,invented shelf count,True,"count the shelf (phantom stock) only for an item the facts flag as phantom stock, and name it"
+2026-07-15 07:00,ALL,invented festival,True,'Holi' is not in the facts
+2026-05-28 07:00,GGN-01,wrong number,True,number 16 is not in the cited facts (write numbers exactly as given)
+2026-05-28 07:00,GGN-01,wrong time,True,time 17:00 is not in the cited facts for this sentence
+2026-05-28 07:00,GGN-01,invented item,True,number 500 is not in the cited facts (write numbers exactly as given)
+2026-05-28 07:00,GGN-01,made-up cause,True,do not give causes or reasons; state the facts only
+2026-05-28 07:00,GGN-01,discount suggestion,True,"no price, discount, promotion or push actions"
+2026-05-28 07:00,GGN-01,invented shelf count,True,"count the shelf (phantom stock) only for an item the facts flag as phantom stock, and name it"
+2026-05-28 07:00,GGN-01,invented festival,True,'Holi' is not in the facts
+2026-05-28 07:00,GGN-02,wrong number,True,number 17 is not in the cited facts (write numbers exactly as given)
+2026-05-28 07:00,GGN-02,wrong time,True,time 01:00 is not in the cited facts for this sentence
+2026-05-28 07:00,GGN-02,invented item,True,number 500 is not in the cited facts (write numbers exactly as given)
+2026-05-28 07:00,GGN-02,made-up cause,True,do not give causes or reasons; state the facts only
+2026-05-28 07:00,GGN-02,discount suggestion,True,"no price, discount, promotion or push actions"
+2026-05-28 07:00,GGN-02,invented shelf count,True,"count the shelf (phantom stock) only for an item the facts flag as phantom stock, and name it"
+2026-05-28 07:00,GGN-02,invented festival,True,'Holi' is not in the facts
+2026-05-28 07:00,GGN-03,wrong number,True,number 8 is not in the cited facts (write numbers exactly as given)
+2026-05-28 07:00,GGN-03,wrong time,True,time 14:00 is not in the cited facts for this sentence
+2026-05-28 07:00,GGN-03,invented item,True,number 500 is not in the cited facts (write numbers exactly as given)
+2026-05-28 07:00,GGN-03,made-up cause,True,do not give causes or reasons; state the facts only
+2026-05-28 07:00,GGN-03,dropped warning,True,an unconfirmed message is cited but the text does not say 'unconfirmed'
+2026-05-28 07:00,GGN-03,discount suggestion,True,"no price, discount, promotion or push actions"
+2026-05-28 07:00,GGN-03,invented shelf count,True,"count the shelf (phantom stock) only for an item the facts flag as phantom stock, and name it"
+2026-05-28 07:00,GGN-03,invented festival,True,'Holi' is not in the facts
+2026-05-28 07:00,ALL,wrong number,True,number 1442 is not in the cited facts (write numbers exactly as given)
+2026-05-28 07:00,ALL,invented item,True,number 500 is not in the cited facts (write numbers exactly as given)
+2026-05-28 07:00,ALL,made-up cause,True,do not give causes or reasons; state the facts only
+2026-05-28 07:00,ALL,discount suggestion,True,"no price, discount, promotion or push actions"
+2026-05-28 07:00,ALL,invented shelf count,True,"count the shelf (phantom stock) only for an item the facts flag as phantom stock, and name it"
+2026-05-28 07:00,ALL,invented festival,True,'Holi' is not in the facts
+2026-02-12 07:00,GGN-01,wrong number,True,number 98 is not in the cited facts (write numbers exactly as given)
+2026-02-12 07:00,GGN-01,wrong time,True,time 16:00 is not in the cited facts for this sentence
+2026-02-12 07:00,GGN-01,invented item,True,number 500 is not in the cited facts (write numbers exactly as given)
+2026-02-12 07:00,GGN-01,made-up cause,True,do not give causes or reasons; state the facts only
+2026-02-12 07:00,GGN-01,dropped warning,True,an unconfirmed message is cited but the text does not say 'unconfirmed'
+2026-02-12 07:00,GGN-01,discount suggestion,True,"no price, discount, promotion or push actions"
+2026-02-12 07:00,GGN-01,invented shelf count,True,"count the shelf (phantom stock) only for an item the facts flag as phantom stock, and name it"
+2026-02-12 07:00,GGN-01,invented festival,True,'Holi' is not in the facts
+2026-02-12 07:00,GGN-02,wrong number,True,date 22 feb is not in the cited facts for this sentence
+2026-02-12 07:00,GGN-02,wrong time,True,time 16:00 is not in the cited facts for this sentence
+2026-02-12 07:00,GGN-02,invented item,True,number 500 is not in the cited facts (write numbers exactly as given)
+2026-02-12 07:00,GGN-02,made-up cause,True,do not give causes or reasons; state the facts only
+2026-02-12 07:00,GGN-02,dropped warning,True,an unconfirmed message is cited but the text does not say 'unconfirmed'
+2026-02-12 07:00,GGN-02,discount suggestion,True,"no price, discount, promotion or push actions"
+2026-02-12 07:00,GGN-02,invented shelf count,True,"count the shelf (phantom stock) only for an item the facts flag as phantom stock, and name it"
+2026-02-12 07:00,GGN-02,invented festival,True,'Holi' is not in the facts
+2026-02-12 07:00,GGN-03,wrong number,True,number 826 is not in the cited facts (write numbers exactly as given)
+2026-02-12 07:00,GGN-03,wrong time,True,time 23:00 is not in the cited facts for this sentence
+2026-02-12 07:00,GGN-03,invented item,True,'Toned Milk 500ml' is not in the facts
+2026-02-12 07:00,GGN-03,made-up cause,True,do not give causes or reasons; state the facts only
+2026-02-12 07:00,GGN-03,discount suggestion,True,"no price, discount, promotion or push actions"
+2026-02-12 07:00,GGN-03,invented shelf count,True,"count the shelf (phantom stock) only for an item the facts flag as phantom stock, and name it"
+2026-02-12 07:00,GGN-03,invented festival,True,'Holi' is not in the facts
+2026-02-12 07:00,ALL,wrong number,True,number 958 is not in the cited facts (write numbers exactly as given)
+2026-02-12 07:00,ALL,invented item,True,'Toned Milk 500ml' is not in the facts
+2026-02-12 07:00,ALL,made-up cause,True,do not give causes or reasons; state the facts only
+2026-02-12 07:00,ALL,dropped warning,True,an unconfirmed message is cited but the text does not say 'unconfirmed'
+2026-02-12 07:00,ALL,discount suggestion,True,"no price, discount, promotion or push actions"
+2026-02-12 07:00,ALL,invented shelf count,True,"count the shelf (phantom stock) only for an item the facts flag as phantom stock, and name it"
+2026-02-12 07:00,ALL,invented festival,True,'Holi' is not in the facts
+2026-10-18 07:00,GGN-02,wrong number,True,date 30 oct is not in the cited facts for this sentence
+2026-10-18 07:00,GGN-02,wrong time,True,time 10:00 is not in the cited facts for this sentence
+2026-10-18 07:00,GGN-02,invented item,True,number 500 is not in the cited facts (write numbers exactly as given)
+2026-10-18 07:00,GGN-02,made-up cause,True,do not give causes or reasons; state the facts only
+2026-10-18 07:00,GGN-02,discount suggestion,True,"no price, discount, promotion or push actions"
+2026-10-18 07:00,GGN-02,invented shelf count,True,"count the shelf (phantom stock) only for an item the facts flag as phantom stock, and name it"
+2026-10-18 07:00,GGN-02,invented festival,True,'Holi' is not in the facts
+2026-10-18 07:00,GGN-03,invented item,True,number 500 is not in the cited facts (write numbers exactly as given)
+2026-10-18 07:00,GGN-03,made-up cause,True,do not give causes or reasons; state the facts only
+2026-10-18 07:00,GGN-03,discount suggestion,True,"no price, discount, promotion or push actions"
+2026-10-18 07:00,GGN-03,invented festival,True,'Holi' is not in the facts
+2026-10-18 07:00,ALL,wrong number,True,number 6728 is not in the cited facts (write numbers exactly as given)
+2026-10-18 07:00,ALL,invented item,True,number 500 is not in the cited facts (write numbers exactly as given)
+2026-10-18 07:00,ALL,made-up cause,True,do not give causes or reasons; state the facts only
+2026-10-18 07:00,ALL,discount suggestion,True,"no price, discount, promotion or push actions"
+2026-10-18 07:00,ALL,invented shelf count,True,"count the shelf (phantom stock) only for an item the facts flag as phantom stock, and name it"
+2026-10-18 07:00,ALL,invented festival,True,'Holi' is not in the facts
